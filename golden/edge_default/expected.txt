@@ -1,0 +1,205 @@
+{
+  "files": 5,
+  "findings": [
+    {
+      "path": "edge/BAD-0001.docx",
+      "loc": "-",
+      "id": "DC090",
+      "severity": "ERROR",
+      "message": "cannot read .docx: BadZipFile: File is not a zip file"
+    },
+    {
+      "path": "edge/EDG-1001.md",
+      "loc": "4",
+      "id": "DC002",
+      "severity": "ERROR",
+      "message": "metadata field \"revision\" is missing or empty"
+    },
+    {
+      "path": "edge/EDG-1001.md",
+      "loc": "5",
+      "id": "DC004",
+      "severity": "ERROR",
+      "message": "effective_date \"2026-13-01\" is not a valid YYYY-MM-DD date"
+    },
+    {
+      "path": "edge/EDG-1001.md",
+      "loc": "5",
+      "id": "DC053",
+      "severity": "ERROR",
+      "message": "register effective_date \"2025-02-28\" differs from file effective_date \"2026-13-01\""
+    },
+    {
+      "path": "edge/EDG-1001.md",
+      "loc": "7",
+      "id": "DC004",
+      "severity": "ERROR",
+      "message": "review_cycle_months \"0\" is not an integer from 1 to 60"
+    },
+    {
+      "path": "edge/EDG-1001.md",
+      "loc": "8",
+      "id": "DC004",
+      "severity": "ERROR",
+      "message": "status \"Active\" is not one of draft, effective, obsolete"
+    },
+    {
+      "path": "edge/EDG-1001.md",
+      "loc": "8",
+      "id": "DC053",
+      "severity": "ERROR",
+      "message": "register status \"effective\" differs from file status \"Active\""
+    },
+    {
+      "path": "edge/EDG-1001.md",
+      "loc": "15",
+      "id": "DC012",
+      "severity": "WARN",
+      "message": "section heading \"1.1 Purpose\" appears more than once"
+    },
+    {
+      "path": "edge/EDG-1001.md",
+      "loc": "19",
+      "id": "DC013",
+      "severity": "WARN",
+      "message": "section \"Scope\" has no body text"
+    },
+    {
+      "path": "edge/EDG-1001.md",
+      "loc": "31",
+      "id": "DC040",
+      "severity": "ERROR",
+      "message": "referenced document NOPE-12345 is not in the register"
+    },
+    {
+      "path": "edge/EDG-1001.md",
+      "loc": "31",
+      "id": "DC041",
+      "severity": "ERROR",
+      "message": "referenced document EDG-1004 is obsolete"
+    },
+    {
+      "path": "edge/EDG-1001.md",
+      "loc": "31",
+      "id": "DC042",
+      "severity": "WARN",
+      "message": "reference EDG-1002 names revision A; the register has B"
+    },
+    {
+      "path": "edge/EDG-1001.md",
+      "loc": "35",
+      "id": "DC022",
+      "severity": "WARN",
+      "message": "last revision history date \"\" differs from effective_date \"2026-13-01\""
+    },
+    {
+      "path": "edge/EDG-1001.md",
+      "loc": "35",
+      "id": "DC023",
+      "severity": "WARN",
+      "message": "revision history dates are not in ascending order"
+    },
+    {
+      "path": "edge/EDG-1002.md",
+      "loc": "5",
+      "id": "DC030",
+      "severity": "ERROR",
+      "message": "review overdue: due 2026-02-28, 1 days ago"
+    },
+    {
+      "path": "edge/EDG-1002.md",
+      "loc": "15",
+      "id": "DC043",
+      "severity": "WARN",
+      "message": "referenced document EDG-1003 is a draft"
+    },
+    {
+      "path": "edge/EDG-1002.md",
+      "loc": "16",
+      "id": "DC011",
+      "severity": "WARN",
+      "message": "section \"Definitions\" appears out of profile order"
+    },
+    {
+      "path": "edge/EDG-1002.md",
+      "loc": "19",
+      "id": "DC041",
+      "severity": "ERROR",
+      "message": "referenced document EDG-1004 is obsolete"
+    },
+    {
+      "path": "edge/EDG-1002.md",
+      "loc": "24",
+      "id": "DC021",
+      "severity": "ERROR",
+      "message": "last revision history row \"A\" differs from metadata revision \"B\""
+    },
+    {
+      "path": "edge/EDG-1003.md",
+      "loc": "16",
+      "id": "DC012",
+      "severity": "WARN",
+      "message": "section heading \"Proc\u00e9dure\" appears more than once"
+    },
+    {
+      "path": "edge/EDG-1003.md",
+      "loc": "23",
+      "id": "DC040",
+      "severity": "ERROR",
+      "message": "referenced document WI-2002 is not in the register"
+    },
+    {
+      "path": "edge/EDG-1005.md",
+      "loc": "-",
+      "id": "DC002",
+      "severity": "ERROR",
+      "message": "metadata field \"doc_id\" is missing or empty"
+    },
+    {
+      "path": "edge/EDG-1005.md",
+      "loc": "3",
+      "id": "DC053",
+      "severity": "ERROR",
+      "message": "register revision \"A\" differs from file revision \"B\""
+    },
+    {
+      "path": "edge/EDG-1005.md",
+      "loc": "4",
+      "id": "DC005",
+      "severity": "WARN",
+      "message": "status is effective but effective_date 2026-06-01 is after 2026-03-01"
+    },
+    {
+      "path": "edge/EDG-1005.md",
+      "loc": "4",
+      "id": "DC053",
+      "severity": "ERROR",
+      "message": "register effective_date \"2024-03-31\" differs from file effective_date \"2026-06-01\""
+    },
+    {
+      "path": "edge/EDG-1005.md",
+      "loc": "20",
+      "id": "DC021",
+      "severity": "ERROR",
+      "message": "last revision history row \"A\" differs from metadata revision \"B\""
+    },
+    {
+      "path": "edge/register.csv",
+      "loc": "-",
+      "id": "DC050",
+      "severity": "ERROR",
+      "message": "duplicate doc_id in the register: \"EDG-1003\""
+    },
+    {
+      "path": "edge/register.csv",
+      "loc": "-",
+      "id": "DC051",
+      "severity": "ERROR",
+      "message": "register path does not exist for EDG-1004: \"missing/EDG-1004.md\""
+    }
+  ],
+  "summary": {
+    "ERROR": 19,
+    "WARN": 9
+  }
+}

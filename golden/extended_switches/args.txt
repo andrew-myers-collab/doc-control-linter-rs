@@ -1,0 +1,10 @@
+lint
+extended
+--today
+2026-03-01
+--skip-code
+--bold-headings
+--meta-table
+any
+--format
+json

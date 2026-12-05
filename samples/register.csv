@@ -1,0 +1,11 @@
+doc_id,title,revision,status,effective_date,review_cycle_months,owner,path
+FRM-3001,Demo Inspection Form,B,obsolete,2024-05-01,24,QA Manager,docs/FRM-3001.docx
+FRM-3002,Demo Nonconformance Form,A,effective,2025-11-03,24,QA Manager,docs/FRM-3002.docx
+SOP-1001,Demo Label Inspection,C,effective,2025-06-01,24,QA Manager,docs/SOP-1001.md
+SOP-1002,Demo Receiving Inspection,c1,effective,2025-09-10,24,QA Manager,docs/SOP-1002.md
+SOP-1003,Demo Storage Control,A,effective,2025-04-01,36,QA Manager,docs/SOP-1003.md
+SOP-1004,Demo Equipment Calibration,A,effective,2023-01-15,24,QA Manager,docs/SOP-1004.md
+SOP-1006,Demo Cleaning Control,B,effective,2025-08-20,24,QA Manager,docs/SOP-1006.md
+SOP-1099,Demo Retired Procedure,A,effective,2025-01-10,24,QA Manager,docs/SOP-1099.md
+WI-2001,Demo Packing Instruction,B,effective,2025-03-20,12,Production Lead,docs/WI-2001.docx
+WI-2002,Demo Pallet Labeling,A,effective,2025-10-01,24,Production Lead,docs/WI-2002.docx

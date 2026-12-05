@@ -1,0 +1,7 @@
+lint
+docs/SOP-1001.md
+docs/WI-2002.docx
+--today
+2026-03-01
+--format
+json

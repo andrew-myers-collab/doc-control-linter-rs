@@ -1,0 +1,30 @@
+{
+  "files": 4,
+  "findings": [
+    {
+      "path": "extended/CODE-1001.md",
+      "loc": "-",
+      "id": "DC010",
+      "severity": "ERROR",
+      "message": "missing required section \"Records\""
+    },
+    {
+      "path": "extended/TRK-1001.docx",
+      "loc": "-",
+      "id": "DC091",
+      "severity": "ERROR",
+      "message": "2 tracked changes are still open"
+    },
+    {
+      "path": "extended/TRK-1001.docx",
+      "loc": "-",
+      "id": "DC092",
+      "severity": "WARN",
+      "message": "1 comments are still in the file"
+    }
+  ],
+  "summary": {
+    "ERROR": 2,
+    "WARN": 1
+  }
+}

@@ -1,0 +1,19 @@
+# dclint report
+
+Linted 10 files: 8 ERROR, 5 WARN
+
+| Path | Loc | ID | Severity | Message |
+|---|---|---|---|---|
+| docs/FRM-3001.docx | t2 | DC022 | WARN | last revision history date "2024-04-15" differs from effective_date "2024-05-01" |
+| docs/FRM-3002.docx | p7 | DC011 | WARN | section "Scope" appears out of profile order |
+| docs/SOP-1002.md | 4 | DC003 | ERROR | revision "c1" does not match the revision pattern |
+| docs/SOP-1002.md | 32 | DC042 | WARN | reference SOP-1001 names revision B; the register has C |
+| docs/SOP-1003.md | - | DC010 | ERROR | missing required section "Records" |
+| docs/SOP-1003.md | 28 | DC040 | ERROR | referenced document WI-9999 is not in the register |
+| docs/SOP-1004.md | 5 | DC030 | ERROR | review overdue: due 2025-01-15, 410 days ago |
+| docs/SOP-1005.md | - | DC001 | ERROR | no metadata block found |
+| docs/SOP-1005.md | - | DC052 | WARN | file is not in the register |
+| docs/SOP-1006.md | 32 | DC041 | ERROR | referenced document FRM-3001 is obsolete |
+| docs/SOP-1006.md | 36 | DC021 | ERROR | last revision history row "A" differs from metadata revision "B" |
+| docs/WI-2001.docx | t1 | DC031 | WARN | review due soon: due 2026-03-20 in 19 days |
+| register.csv | - | DC051 | ERROR | register path does not exist for SOP-1099: "docs/SOP-1099.md" |

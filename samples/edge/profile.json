@@ -1,0 +1,4 @@
+{
+  "required_sections": ["Purpose", "Scope??", "Procedure", "Definitions", "References"],
+  "skip_code": true
+}

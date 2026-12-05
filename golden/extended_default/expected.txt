@@ -1,0 +1,86 @@
+{
+  "files": 4,
+  "findings": [
+    {
+      "path": "extended/BLD-1001.docx",
+      "loc": "-",
+      "id": "DC010",
+      "severity": "ERROR",
+      "message": "missing required section \"Procedure\""
+    },
+    {
+      "path": "extended/BLD-1001.docx",
+      "loc": "-",
+      "id": "DC010",
+      "severity": "ERROR",
+      "message": "missing required section \"Purpose\""
+    },
+    {
+      "path": "extended/BLD-1001.docx",
+      "loc": "-",
+      "id": "DC010",
+      "severity": "ERROR",
+      "message": "missing required section \"Records\""
+    },
+    {
+      "path": "extended/BLD-1001.docx",
+      "loc": "-",
+      "id": "DC010",
+      "severity": "ERROR",
+      "message": "missing required section \"References\""
+    },
+    {
+      "path": "extended/BLD-1001.docx",
+      "loc": "-",
+      "id": "DC010",
+      "severity": "ERROR",
+      "message": "missing required section \"Revision History\""
+    },
+    {
+      "path": "extended/BLD-1001.docx",
+      "loc": "-",
+      "id": "DC010",
+      "severity": "ERROR",
+      "message": "missing required section \"Scope\""
+    },
+    {
+      "path": "extended/BLD-1001.docx",
+      "loc": "-",
+      "id": "DC020",
+      "severity": "ERROR",
+      "message": "no revision history table found"
+    },
+    {
+      "path": "extended/CODE-1001.md",
+      "loc": "37",
+      "id": "DC011",
+      "severity": "WARN",
+      "message": "section \"Records\" appears out of profile order"
+    },
+    {
+      "path": "extended/TBL-1001.docx",
+      "loc": "-",
+      "id": "DC001",
+      "severity": "ERROR",
+      "message": "no metadata block found"
+    },
+    {
+      "path": "extended/TRK-1001.docx",
+      "loc": "-",
+      "id": "DC091",
+      "severity": "ERROR",
+      "message": "2 tracked changes are still open"
+    },
+    {
+      "path": "extended/TRK-1001.docx",
+      "loc": "-",
+      "id": "DC092",
+      "severity": "WARN",
+      "message": "1 comments are still in the file"
+    }
+  ],
+  "summary": {
+    "ERROR": 9,
+    "WARN": 2
+  }
+}

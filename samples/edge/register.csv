@@ -1,0 +1,8 @@
+doc_id,title,revision,status,effective_date,review_cycle_months,owner,path
+EDG-1001,Demo Edge Metadata,A,effective,2025-02-28,12,QA Manager,EDG-1001.md
+EDG-1002,Demo Edge References,B,effective,2026-01-31,1,QA Manager,EDG-1002.md
+EDG-1003,Demo Draft Target,A,draft,2025-05-05,24,Doc Control,EDG-1003.md
+EDG-1003,Demo Duplicate Row,A,draft,2025-05-05,24,Doc Control,EDG-1003.md
+EDG-1004,"Demo Obsolete, Quoted",C,obsolete,2024-01-01,24,QA Manager,missing/EDG-1004.md
+EDG-1005,Demo No Id File,A,effective,2024-03-31,24,Ops | Lead,EDG-1005.md
+,,,,,,,

@@ -1,0 +1,10 @@
+--format
+md
+lint
+docs
+--register
+register.csv
+--profile
+profile.json
+--today
+2026-03-01

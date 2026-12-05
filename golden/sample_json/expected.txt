@@ -1,0 +1,100 @@
+{
+  "files": 10,
+  "findings": [
+    {
+      "path": "docs/FRM-3001.docx",
+      "loc": "t2",
+      "id": "DC022",
+      "severity": "WARN",
+      "message": "last revision history date \"2024-04-15\" differs from effective_date \"2024-05-01\""
+    },
+    {
+      "path": "docs/FRM-3002.docx",
+      "loc": "p7",
+      "id": "DC011",
+      "severity": "WARN",
+      "message": "section \"Scope\" appears out of profile order"
+    },
+    {
+      "path": "docs/SOP-1002.md",
+      "loc": "4",
+      "id": "DC003",
+      "severity": "ERROR",
+      "message": "revision \"c1\" does not match the revision pattern"
+    },
+    {
+      "path": "docs/SOP-1002.md",
+      "loc": "32",
+      "id": "DC042",
+      "severity": "WARN",
+      "message": "reference SOP-1001 names revision B; the register has C"
+    },
+    {
+      "path": "docs/SOP-1003.md",
+      "loc": "-",
+      "id": "DC010",
+      "severity": "ERROR",
+      "message": "missing required section \"Records\""
+    },
+    {
+      "path": "docs/SOP-1003.md",
+      "loc": "28",
+      "id": "DC040",
+      "severity": "ERROR",
+      "message": "referenced document WI-9999 is not in the register"
+    },
+    {
+      "path": "docs/SOP-1004.md",
+      "loc": "5",
+      "id": "DC030",
+      "severity": "ERROR",
+      "message": "review overdue: due 2025-01-15, 410 days ago"
+    },
+    {
+      "path": "docs/SOP-1005.md",
+      "loc": "-",
+      "id": "DC001",
+      "severity": "ERROR",
+      "message": "no metadata block found"
+    },
+    {
+      "path": "docs/SOP-1005.md",
+      "loc": "-",
+      "id": "DC052",
+      "severity": "WARN",
+      "message": "file is not in the register"
+    },
+    {
+      "path": "docs/SOP-1006.md",
+      "loc": "32",
+      "id": "DC041",
+      "severity": "ERROR",
+      "message": "referenced document FRM-3001 is obsolete"
+    },
+    {
+      "path": "docs/SOP-1006.md",
+      "loc": "36",
+      "id": "DC021",
+      "severity": "ERROR",
+      "message": "last revision history row \"A\" differs from metadata revision \"B\""
+    },
+    {
+      "path": "docs/WI-2001.docx",
+      "loc": "t1",
+      "id": "DC031",
+      "severity": "WARN",
+      "message": "review due soon: due 2026-03-20 in 19 days"
+    },
+    {
+      "path": "register.csv",
+      "loc": "-",
+      "id": "DC051",
+      "severity": "ERROR",
+      "message": "register path does not exist for SOP-1099: \"docs/SOP-1099.md\""
+    }
+  ],
+  "summary": {
+    "ERROR": 8,
+    "WARN": 5
+  }
+}

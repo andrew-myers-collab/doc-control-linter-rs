@@ -1,0 +1,13 @@
+{
+  "required_sections": [
+    "Purpose",
+    "Scope",
+    "Definitions?",
+    "Procedure",
+    "Records",
+    "References",
+    "Revision History"
+  ],
+  "revision_pattern": "^([A-Z]{1,2}|\\d{1,3})$",
+  "reference_pattern": "\\b([A-Z]{2,5}-\\d{3,5})(?:\\s+Rev\\.?\\s*([A-Z]{1,2}|\\d{1,3}))?\\b"
+}

@@ -1,0 +1,18 @@
+# dclint report
+
+Linted 2 files: 7 ERROR, 5 WARN
+
+| Path | Loc | ID | Severity | Message |
+|---|---|---|---|---|
+| edge/EDG-1001.md | - | DC010 | ERROR | missing required section "Definitions" |
+| edge/EDG-1001.md | 4 | DC002 | ERROR | metadata field "revision" is missing or empty |
+| edge/EDG-1001.md | 5 | DC004 | ERROR | effective_date "2026-13-01" is not a valid YYYY-MM-DD date |
+| edge/EDG-1001.md | 7 | DC004 | ERROR | review_cycle_months "0" is not an integer from 1 to 60 |
+| edge/EDG-1001.md | 8 | DC004 | ERROR | status "Active" is not one of draft, effective, obsolete |
+| edge/EDG-1001.md | 15 | DC012 | WARN | section heading "1.1 Purpose" appears more than once |
+| edge/EDG-1001.md | 23 | DC013 | WARN | section "Procedure" has no body text |
+| edge/EDG-1001.md | 35 | DC022 | WARN | last revision history date "" differs from effective_date "2026-13-01" |
+| edge/EDG-1001.md | 35 | DC023 | WARN | revision history dates are not in ascending order |
+| edge/EDG-1002.md | 5 | DC030 | ERROR | review overdue: due 2026-02-28, 1 days ago |
+| edge/EDG-1002.md | 24 | DC021 | ERROR | last revision history row "A" differs from metadata revision "B" |
+| edge/EDG-1002.md | 26 | DC014 | WARN | unclosed code fence opened at line 26 |

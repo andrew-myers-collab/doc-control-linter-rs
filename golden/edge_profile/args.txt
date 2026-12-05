@@ -1,0 +1,9 @@
+lint
+edge/EDG-1001.md
+edge/EDG-1002.md
+--profile
+edge/profile.json
+--today
+2026-03-01
+--format
+md

@@ -1,0 +1,32 @@
+Linted 5 files: 20 ERROR, 11 WARN
+edge/BAD-0001.docx:-: DC090 ERROR cannot read .docx: BadZipFile: File is not a zip file
+edge/EDG-1001.md:-: DC010 ERROR missing required section "Records"
+edge/EDG-1001.md:4: DC002 ERROR metadata field "revision" is missing or empty
+edge/EDG-1001.md:5: DC004 ERROR effective_date "2026-13-01" is not a valid YYYY-MM-DD date
+edge/EDG-1001.md:5: DC053 ERROR register effective_date "2025-02-28" differs from file effective_date "2026-13-01"
+edge/EDG-1001.md:7: DC004 ERROR review_cycle_months "0" is not an integer from 1 to 60
+edge/EDG-1001.md:8: DC004 ERROR status "Active" is not one of draft, effective, obsolete
+edge/EDG-1001.md:8: DC053 ERROR register status "effective" differs from file status "Active"
+edge/EDG-1001.md:15: DC012 WARN section heading "1.1 Purpose" appears more than once
+edge/EDG-1001.md:19: DC013 WARN section "Scope" has no body text
+edge/EDG-1001.md:23: DC013 WARN section "Procedure" has no body text
+edge/EDG-1001.md:31: DC040 ERROR referenced document NOPE-12345 is not in the register
+edge/EDG-1001.md:31: DC041 ERROR referenced document EDG-1004 is obsolete
+edge/EDG-1001.md:31: DC042 WARN reference EDG-1002 names revision A; the register has B
+edge/EDG-1001.md:35: DC022 WARN last revision history date "" differs from effective_date "2026-13-01"
+edge/EDG-1001.md:35: DC023 WARN revision history dates are not in ascending order
+edge/EDG-1002.md:5: DC030 ERROR review overdue: due 2026-02-28, 1 days ago
+edge/EDG-1002.md:15: DC043 WARN referenced document EDG-1003 is a draft
+edge/EDG-1002.md:16: DC011 WARN section "Definitions" appears out of profile order
+edge/EDG-1002.md:19: DC041 ERROR referenced document EDG-1004 is obsolete
+edge/EDG-1002.md:24: DC021 ERROR last revision history row "A" differs from metadata revision "B"
+edge/EDG-1002.md:26: DC014 WARN unclosed code fence opened at line 26
+edge/EDG-1003.md:16: DC012 WARN section heading "Procédure" appears more than once
+edge/EDG-1003.md:23: DC040 ERROR referenced document WI-2002 is not in the register
+edge/EDG-1005.md:-: DC002 ERROR metadata field "doc_id" is missing or empty
+edge/EDG-1005.md:3: DC053 ERROR register revision "A" differs from file revision "B"
+edge/EDG-1005.md:4: DC005 WARN status is effective but effective_date 2026-06-01 is after 2026-03-01
+edge/EDG-1005.md:4: DC053 ERROR register effective_date "2024-03-31" differs from file effective_date "2026-06-01"
+edge/EDG-1005.md:20: DC021 ERROR last revision history row "A" differs from metadata revision "B"
+edge/register.csv:-: DC050 ERROR duplicate doc_id in the register: "EDG-1003"
+edge/register.csv:-: DC051 ERROR register path does not exist for EDG-1004: "missing/EDG-1004.md"

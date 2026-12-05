@@ -1,0 +1,31 @@
+{
+  "window": 30,
+  "overdue": [
+    {
+      "state": "overdue",
+      "doc_id": "EDG-1001",
+      "revision": "A",
+      "due": "2026-02-28",
+      "days_left": -1,
+      "owner": "QA Manager"
+    },
+    {
+      "state": "overdue",
+      "doc_id": "EDG-1002",
+      "revision": "B",
+      "due": "2026-02-28",
+      "days_left": -1,
+      "owner": "QA Manager"
+    }
+  ],
+  "due_soon": [
+    {
+      "state": "soon",
+      "doc_id": "EDG-1005",
+      "revision": "A",
+      "due": "2026-03-31",
+      "days_left": 30,
+      "owner": "Ops | Lead"
+    }
+  ]
+}

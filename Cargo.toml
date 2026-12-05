@@ -1,0 +1,17 @@
+[package]
+name = "doc-control-linter-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Lint controlled documents (Markdown, .docx) and report review dates. Rust port of doc-control-linter."
+license = "MIT"
+publish = false
+
+[[bin]]
+name = "dclint"
+path = "src/main.rs"
+
+[dependencies]
+# Raw DEFLATE decoder for the .docx zip entries.
+miniz_oxide = "=0.8.0"
+# Profile patterns (revision_pattern, reference_pattern) are regular expressions.
+regex = "=1.10.6"

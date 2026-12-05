@@ -1,0 +1,6 @@
+lint
+docs
+--register
+register.csv
+--today
+2026-03-01
