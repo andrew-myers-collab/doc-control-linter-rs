@@ -1,5 +1,7 @@
 # doc-control-linter-rs
 
+[![ci](https://github.com/andrew-myers-collab/doc-control-linter-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/doc-control-linter-rs/actions/workflows/ci.yml)
+
 Controlled documents (procedures, work instructions, forms) often miss required sections, carry a wrong revision block, pass their review date, or refer to documents that are obsolete or do not exist. `dclint` lints Markdown and .docx documents against a profile and a document register, and prints a review-due report.
 
 This repository is a Rust port of the Python project `doc-control-linter`. It keeps the same rule IDs, messages, report fields, sort order, date math, and exit codes, so that a reader can compare the two implementations. The tests compare the port output with golden files that the original tool produced.
